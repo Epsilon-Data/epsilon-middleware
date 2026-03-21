@@ -1,0 +1,10 @@
+.env
+deploy.sh
+.idea/
+.claude/
+.coverage
+__pycache__/
+*.pyc
+build/
+deployment.zip
+*.egg-info/
